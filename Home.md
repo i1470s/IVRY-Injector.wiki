@@ -8,12 +8,12 @@ Dll Injector = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki/Dll-Injec
 
 Coming Soon = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki)
 
-Minecraft Client = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki)
+Minecraft Client = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki/Minecraft-Client)
 
-Gta Menu = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki)
+Gta Menu = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki/Gta-Menu)
 
 Coming Soon = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki)
 
-Settings = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki)
+Settings = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki/Settings)
 
 This wiki is not complete and probably wont be till V.2
