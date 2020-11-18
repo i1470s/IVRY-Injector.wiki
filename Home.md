@@ -14,4 +14,6 @@ Gta Menu = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki)
 
 Coming Soon = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki)
 
+Settings = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki)
+
 This wiki is not complete and probably wont be till V.2
