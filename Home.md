@@ -12,7 +12,7 @@ Minecraft Client = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki/4.-Mi
 
 Gta Menu = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki/5.-Gta-Menu)
 
-Coming Soon = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki/6.-Coming-Soon)
+Among Us Menu = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki/6.-Coming-Soon)
 
 Settings = [Click Me](https://github.com/i1470s/IVRY-Injector/wiki/7.-Settings)
 
